@@ -1,0 +1,7 @@
+interface:
+  display_name: "坐标飞轮 · 微信读书"
+  short_description: "打开你的微信读书立体书架，从每日回顾到摘录写作都在同一处"
+  icon_small: "./assets/zerolab-logo.png"
+  icon_large: "./assets/zerolab-logo.png"
+  brand_color: "#0A347C"
+  default_prompt: "用 $weread-flywheel 在工作台里打开我的微信读书书架。"

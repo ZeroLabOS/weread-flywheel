@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#fcf9f2" />
+    <title>坐标飞轮 · 微信读书</title>
+    <link rel="icon" type="image/png" href="zerolab-logo.png" />
+    <link rel="apple-touch-icon" href="zerolab-logo.png" />
+    <link rel="preload" as="image" href="zuobiaojiang.png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="icons.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap top">
+        <button class="brand" data-go="shelf" title="坐标原点研究室 · 坐标飞轮">
+          <img src="zerolab-logo.png" alt="坐标原点研究室 ZeroLab" />坐标飞轮
+        </button>
+        <nav aria-label="工作台"></nav>
+        <div class="tools"></div>
+      </div>
+    </header>
+    <main class="wrap" id="main"><div class="loading">正在打开书架…</div></main>
+    <button id="up" hidden aria-label="回到顶部" class="square" data-action="up"></button>
+    <dialog id="modal"></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
